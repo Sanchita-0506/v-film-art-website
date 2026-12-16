@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V_FILM_ART | Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="admin-header">
+        <h1>V_FILM_ART</h1>
+        <p>Private Admin Dashboard</p>
+        <button id="logout-btn">Logout</button>
+    </header>
+
+    <main class="admin-container">
+
+        <h2>Welcome, Vivek!</h2>
+
+        <section class="admin-stats">
+            <div class="admin-card">
+                <h3>Total Bookings</h3>
+                <p id="total-bookings">0</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Upcoming Events</h3>
+                <p id="upcoming-events">0</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Pending Payments</h3>
+                <p id="pending-payments">0</p>
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <section class="admin-section">
+    <h2>Booking Management</h2>
+    <p>View and manage customer bookings here.</p>
+
+    <input
+        type="text"
+        id="booking-search"
+        placeholder="Search by customer, phone or event date..."
+    >
+
+    <div id="admin-bookings">
+        No bookings available yet.
+    </div>
+</section>
+
+        <section class="admin-section">
+   
+<section class="admin-section">
+    <h2>Manage Photography Packages</h2>
+
+    <div class="category-manager">
+        <h3>Manage Package Categories</h3>
+
+        <input
+            type="text"
+            id="new-package-category"
+            placeholder="Enter new package category"
+        >
+
+        <button type="button" id="add-package-category">
+            Add Category
+        </button>
+
+        <div id="package-category-list">
+            Loading categories...
+        </div>
+    </div>
+
+    <form id="package-form">
+        <input type="hidden" id="package-id">
+
+        <label for="package-category">Category</label>
+        <select id="package-category" required>
+            <option value="">Loading Categories...</option>
+        </select>
+
+        <label for="package-name">Package Name</label>
+        <input type="text" id="package-name" required>
+
+        <label for="package-price">Price (₹)</label>
+        <input type="number" id="package-price" min="0" required>
+
+        <label for="package-description">Package Description</label>
+        <textarea id="package-description" rows="5"></textarea>
+
+        <button type="submit">Save Package</button>
+        <button type="button" id="cancel-package-edit">
+            Cancel Edit
+        </button>
+    </form>
+
+    <h3>Existing Packages</h3>
+    <div id="package-list-admin">
+        Loading packages...
+    </div>
+</section>
+
+
+<!-- CALENDAR MANAGEMENT -->
+<section class="admin-section">
+    <h2>Booking Calendar Management</h2>
+    <p>Manage studio availability and blocked dates.</p>
+
+    <form id="calendar-admin-form">
+        <label for="admin-calendar-date">Select Date</label>
+        <input type="date" id="admin-calendar-date" required>
+
+        <label for="admin-calendar-status">Date Status</label>
+        <select id="admin-calendar-status" required>
+            <option value="Booked">Booked</option>
+            <option value="Unavailable">Unavailable</option>
+        </select>
+
+        <button type="submit">Save Date</button>
+    </form>
+
+    <h3>Managed Dates</h3>
+    <div id="admin-calendar-list">
+        Loading calendar dates...
+    </div>
+</section>
+
+        <section class="admin-section">
+            <h2>Calendar Management</h2>
+            <p>Manage available and booked dates.</p>
+            <div id="admin-calendar">
+                Calendar management will appear here.
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <h2>Payment Management</h2>
+            <div id="admin-payments">
+                Payment management will appear here.
+            </div>
+        </section>
+
+        <section class="admin-section">
+    <h2>Gallery Management</h2>
+
+    <!-- Gallery Category Management -->
+    <div class="category-manager">
+        <h3>Manage Gallery Categories</h3>
+
+        <input
+            type="text"
+            id="new-gallery-category"
+            placeholder="Enter new gallery category"
+        >
+
+        <button type="button" id="add-gallery-category">
+            Add Category
+        </button>
+
+        <div id="gallery-category-list">
+            Loading categories...
+        </div>
+    </div>
+
+    <!-- Gallery Photo Upload -->
+    <form id="gallery-form">
+
+        <label>Photo Category</label>
+        <select id="gallery-category" required>
+            <option value="">Select Category</option>
+        </select>
+
+        <label>Photo Title</label>
+        <input
+            type="text"
+            id="gallery-title"
+            placeholder="Enter photo title"
+            required
+        >
+
+        <label>Select Photos</label>
+        <input
+            type="file"
+            id="gallery-file"
+            accept="image/*"
+            multiple
+            required
+        >
+
+        <p>You can select multiple photos at once.</p>
+
+        <button type="submit">Upload Photos</button>
+    </form>
+
+    <h3>Uploaded Photos</h3>
+
+    <div id="admin-gallery">
+        Loading gallery...
+    </div>
+</section>
+
+<section class="admin-section">
+    <h2>Customer Review Management</h2>
+    <p>Approve and manage customer reviews.</p>
+    <div id="admin-reviews">
+        Loading reviews...
+    </div>
+</section>
+
+
+<section class="admin-section">
+    <h2>Payment QR Management</h2>
+    <p>Upload or update your studio payment QR code.</p>
+
+    <form id="qr-upload-form">
+        <input
+            type="file"
+            id="qr-file"
+            accept="image/png,image/jpeg,image/webp"
+            required
+        >
+        <button type="submit">Upload Payment QR</button>
+    </form>
+
+    <div id="admin-qr-preview">
+        No QR uploaded yet.
+    </div>
+</section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="admin.js"></script>
+    <script src="admin-dashboard.js"></script>
+
+</body>
+</html>

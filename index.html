@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>V_FILM_ART | Photography & Film</title>
+
+    <meta name="description"
+        content="V_FILM_ART Photography & Film. Photography, cinematic films, drone shoots, frames and creative services.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">V_FILM_ART</div>
+
+        <p>PHOTOGRAPHY & FILM</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#packages">Packages</a>
+            <a href="#gallery">Highlights</a>
+            <a href="#booking">Booking</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME / ORIGINAL BANNER -->
+    <section id="home" class="hero">
+
+        <img
+            src="./studio-banner.jpg"
+            alt="V_FILM_ART Original Studio Banner"
+            class="studio-banner">
+
+    </section>
+
+
+    <!-- WELCOME -->
+    <section class="welcome">
+
+        <p>CAPTURE • CREATE • INSPIRE</p>
+
+        <h1>Every Moment Deserves To Be Remembered.</h1>
+
+        <p>
+            Photography | Cinematic | Drone | Frames | Graphics
+        </p>
+
+        <a href="#packages" class="btn">
+            Explore Packages
+        </a>
+
+    </section>
+
+
+    <!-- PACKAGES -->
+    <section id="packages">
+
+        <h2>Our Photography Packages</h2>
+
+        <p>
+            Choose the perfect photography experience for your special moments.
+        </p>
+
+        <div id="package-list">
+
+            <!-- Packages will be loaded here -->
+
+        </div>
+
+    </section>
+<!-- BOOKING CALENDAR -->
+<section id="booking-calendar">
+    <h2>Check Event Date Availability</h2>
+    <p>Choose a date to check its availability.</p>
+
+    <div class="calendar-container">
+        <div class="calendar-header">
+            <button id="prev-month" type="button">❮</button>
+            <h3 id="calendar-month-year">Loading...</h3>
+            <button id="next-month" type="button">❯</button>
+        </div>
+
+        <div class="calendar-weekdays">
+            <div>Sun</div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            <div>Sat</div>
+        </div>
+
+        <div id="calendar-days"></div>
+
+        <div class="calendar-legend">
+            <span>🟢 Available</span>
+            <span>🔴 Booked</span>
+            <span>🟡 Unavailable</span>
+        </div>
+    </div>
+</section>
+
+    <!-- HIGHLIGHTS / GALLERY -->
+   <section id="gallery">
+    <h2>Our Highlights</h2>
+
+    <p>
+        Explore some beautiful moments captured by V_FILM_ART.
+    </p>
+
+    <div id="gallery-filters">
+        <button class="gallery-filter active" data-category="All">
+            All
+        </button>
+    </div>
+
+    <div id="gallery-list">
+        Loading our highlights...
+    </div>
+</section>
+
+
+    <!-- BOOKING -->
+    <section id="booking">
+
+        <h2>Book Your Special Date</h2>
+
+        <p>
+            Check available dates and reserve your photography session.
+        </p>
+
+        <div class="booking-container">
+
+    <div id="booking-form">
+
+                <h3>Booking Details</h3>
+
+                <form id="customer-booking-form">
+
+                    <label for="customer-name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Enter your name"
+                        required>
+
+                    <label for="customer-phone">WhatsApp Number</label>
+
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        placeholder="Enter WhatsApp number"
+                        required>
+
+                    <label for="event-type">Event Type</label>
+
+                    <select id="event-type" required>
+
+                        <option value="">Select event</option>
+                        <option value="Wedding">Wedding</option>
+                        <option value="Pre-Wedding">Pre-Wedding</option>
+                        <option value="Engagement">Engagement</option>
+                        <option value="Birthday">Birthday</option>
+                        <option value="Baby Shoot">Baby Shoot</option>
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                    <label for="selected-package">Select Package</label>
+
+                    <select id="selected-package" required>
+
+                        <option value="">Choose package</option>
+
+                    </select>
+
+                    <label for="booking-date">Select Date</label>
+
+                    <input
+                        type="date"
+                        id="booking-date"
+                        required>
+
+                    <label for="customer-message">Additional Details</label>
+
+                    <textarea
+                        id="customer-message"
+                        placeholder="Tell us about your requirements"></textarea>
+
+                   <button type="submit" class="btn" id="booking-submit-btn">
+    Send Booking Request
+</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAYMENT -->
+    <section id="payment">
+
+        <h2>Payment Information</h2>
+
+        <p>
+            Scan our UPI QR code to make your booking payment.
+        </p>
+
+        <div id="payment-qr">
+
+            <!-- Your payment QR code will be added here -->
+
+        </div>
+
+        <p>
+            Please share your payment confirmation with our studio.
+        </p>
+
+    </section>
+
+
+    <!-- REVIEWS -->
+    <section id="reviews">
+
+        <h2>Customer Reviews</h2>
+
+        <p>
+            Your experience and feedback mean a lot to us.
+        </p>
+
+        <div id="review-list">
+
+            <!-- Customer reviews will appear here -->
+
+        </div>
+
+        <h3>Share Your Experience</h3>
+
+        <form id="review-form">
+
+            <input
+                type="text"
+                id="review-name"
+                placeholder="Your name"
+                required>
+
+            <select id="review-rating" required>
+
+                <option value="">Select rating</option>
+                <option value="5">★★★★★ - Excellent</option>
+                <option value="4">★★★★ - Very Good</option>
+                <option value="3">★★★ - Good</option>
+                <option value="2">★★ - Average</option>
+                <option value="1">★ - Poor</option>
+
+            </select>
+
+            <textarea
+                id="review-message"
+                placeholder="Write your review"
+                required></textarea>
+
+            <button type="submit" class="btn">
+                Submit Review
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- GOOGLE MAP -->
+    <section id="location">
+
+        <section id="location">
+    <h2>Find Our Studio</h2>
+    <p>Visit V_FILM_ART Photography & Film.</p>
+
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps?q=V_FILM_ART%20Photography%20and%20Film%20Satara%20Maharashtra&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+
+        </div>
+
+    </section>
+
+
+<section id="reviews">
+    <h2>What Our Clients Say</h2>
+    <p>Memories and experiences shared by our clients.</p>
+
+    <div id="customer-reviews">
+        <p>Loading reviews...</p>
+    </div>
+</section>
+
+<section id="visit-studio">
+    <h2>Visit Our Studio</h2>
+    <p>We would love to meet you and help capture your special moments.</p>
+
+    <a href="https://maps.app.goo.gl/BusXEdWDu86DgAWf7?g_st=ic"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="map-button">
+        Get Directions
+    </a>
+</section>
+    <!-- CONTACT -->
+    <section id="contact">
+<div class="contact-details">
+    <h3>Visit Our Studio</h3>
+
+    <p>📞 Phone: +91 8862022524</p>
+
+    <a href="https://wa.me/918862022524"
+       target="_blank" rel="noopener">
+        Chat with us on WhatsApp
+    </a>
+
+    <br><br>
+
+    <a href="https://maps.app.goo.gl/BusXEdWDu86DgAWf7?g_st=ic"
+       target="_blank" rel="noopener">
+        Get Directions to Our Studio
+    </a>
+</div>
+        <h2>Contact V_FILM_ART</h2>
+
+        <p>Photography • Cinematic • Drone • Frames • Graphics</p>
+
+        <p>
+            Phone:
+            <a href="tel:+918862022524">
+                +91 886 2022524
+            </a>
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:vikijagdale2811@gmail.com">
+                vikijagdale2811@gmail.com
+            </a>
+        </p>
+
+        <a
+            href="https://wa.me/918862022524"
+            target="_blank"
+            rel="noopener"
+            class="btn">
+            Contact on WhatsApp
+        </a>
+
+    </section>
+
+
+<section id="payment">
+    <h2>Studio Payment</h2>
+    <p>Scan the QR code to make your payment.</p>
+
+    <div id="customer-payment-qr">
+        Payment QR will appear here.
+    </div>
+</section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>V_FILM_ART</h3>
+
+        <p>PHOTOGRAPHY & FILM</p>
+
+        <p>CAPTURE • CREATE • INSPIRE</p>
+
+        <p>© 2026 V_FILM_ART. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

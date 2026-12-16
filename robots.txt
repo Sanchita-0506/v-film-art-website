@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://v-film-art-website.netlify.app/sitemap.xml
